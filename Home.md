@@ -21,3 +21,4 @@ Extracting from our motivations/influences, some of the main features include:
 - Ability to switch choices before submission
 - On-Hover animations for each sentiment
 - Ability to use arrow keys to make selection
+- Scaling icons based on screen size
