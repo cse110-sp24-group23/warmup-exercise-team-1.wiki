@@ -37,7 +37,7 @@ The images found in the `./images_arcs` folder can be redrawn, assuming the new 
 
 ### Change Number of Slices
 This is slightly more complicated, but we define the global variable of
-```
+```css
 --piece-arc-degrees: calc(180deg / 6);
 ```
 wherein we could exchange 6 for any postive integer in theory.
@@ -45,11 +45,11 @@ However going beyond 6 would require adding more `rating-x` elements in the .css
 
 
 .css:
-```
+```css
 --piece-arc-degrees: calc(180deg / n);
 ```
 
-```
+```css
 #rating-n {
     transform: rotate(calc((n-1) * var(--piece-arc-degrees)));
     -ms-transform: rotate(calc((n-1) * var(--piece-arc-degrees)));
