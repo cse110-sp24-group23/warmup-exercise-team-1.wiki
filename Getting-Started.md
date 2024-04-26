@@ -12,7 +12,7 @@ Sentiment Rating Widget does not have any outside dependencies, so this will be 
 
 To make sure that the code is running correctly, we can take advantage of a simple python http server.
 
-In our base directory, we can run 
+In our cloned directory, we can run 
 
 Python 3.x:
 ```
